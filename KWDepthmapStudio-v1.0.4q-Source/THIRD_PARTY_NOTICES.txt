@@ -1,0 +1,99 @@
+KWDepthmapStudio | Third-party credits and notices
+
+KWDepthmapStudio was created by Arthur Robert Schmitt. The third-party
+components and model weights listed here retain their respective terms and
+attribution. See the licenses folder for upstream license texts and the
+installer's generated inventory of runtime packages.
+
+BUNDLED DEPTH AND SEGMENTATION MODELS
+
+Depth Anything V2 Small — Lihe Yang, Bingyi Kang, Zilong Huang, Xiaogang Xu,
+Jiashi Feng, and Hengshuang Zhao. Apache License 2.0. The bundled artifact is
+the Hugging Face Transformers conversion. The upstream model card is included.
+https://github.com/DepthAnything/Depth-Anything-V2
+https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf/tree/5426e4f0f36572d16453bbda7a8389317b1bef99
+https://arxiv.org/abs/2406.09414
+
+Depth Anything 3 Small — ByteDance Seed and contributors. Apache License 2.0
+for the Small checkpoint. The installer uses the ONNX export by ONNX Community.
+https://github.com/ByteDance-Seed/Depth-Anything-3
+https://huggingface.co/onnx-community/depth-anything-v3-small/tree/0b6a7f3bf5595f9950b91389e0da3a0de130324c
+
+IS-Net / Highly Accurate Dichotomous Image Segmentation — Xuebin Qin,
+Hang Dai, Xiaobin Hu, Deng-Ping Fan, Ling Shao, and Luc Van Gool.
+The isnet-general-use.onnx artifact is distributed by Daniel Gatis and the
+rembg project. The DIS code and evaluation metric are Apache License 2.0.
+The published DIS5K dataset has separate terms. Those code and dataset
+statements do not establish the terms of the precise trained ONNX weights.
+https://github.com/xuebinqin/DIS
+https://github.com/danielgatis/rembg/releases/tag/v0.0.0
+https://github.com/xuebinqin/DIS/issues/150
+https://arxiv.org/abs/2203.03041
+
+OPTIONAL CHECKPOINTS
+
+Depth Anything V2 Base, Large and metric fine-tunes — Depth Anything team.
+The upstream relative Base/Large weights use CC BY-NC 4.0. Consult the exact
+checkpoint's model card and backbone terms for metric variants.
+https://github.com/DepthAnything/Depth-Anything-V2#license
+https://github.com/DepthAnything/Depth-Anything-V2/tree/main/metric_depth
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Depth Anything 3 Mono Large — ByteDance Seed. Apache License 2.0 for the
+checkpoint. Optional ONNX conversion by ohaiibuzzle for ReViBlur.
+https://huggingface.co/ohaiibuzzle/DA3-ONNX/tree/9a652222e52fb5fff14cffe1347271a766dee88f
+
+MiDaS / DPT Hybrid — René Ranftl and contributors. The packaged application
+offers an optional download of the Intel Transformers checkpoint.
+https://github.com/isl-org/MiDaS
+https://huggingface.co/Intel/dpt-hybrid-midas
+
+ZoeDepth — Shariq Farooq Bhat and contributors. The optional NYU + KITTI
+checkpoint is the Intel Transformers conversion.
+https://github.com/isl-org/ZoeDepth
+https://huggingface.co/Intel/zoedepth-nyu-kitti
+
+RUNTIME AND BUILD COMPONENTS
+
+CPython — Python Software Foundation and contributors. PSF and bundled notices.
+Tcl/Tk — Tcl/Tk contributors. Tcl/Tk license terms are included.
+PyTorch — PyTorch contributors. CPU wheel license and third-party NOTICE included.
+ONNX Runtime — Microsoft and contributors. MIT and upstream third-party notices.
+Transformers, Hugging Face Hub, Tokenizers and Safetensors — Hugging Face and
+contributors. See wheel metadata and license files for their respective terms.
+OpenCV and opencv-python — OpenCV and wheel contributors. See both the license
+and third-party notices distributed with the Windows wheel.
+NumPy — NumPy Developers. See the NumPy wheel and bundled library notices.
+Pillow / PIL — Pillow contributors, Secret Labs AB and Fredrik Lundh.
+VTracer — Vision Cortex and VTracer contributors. MIT or Apache License 2.0.
+resvg-py — baseplate-admin and contributors. MIT.
+resvg — RazrFalcon, Linebender and contributors. MIT or Apache License 2.0.
+Requests — Kenneth Reitz and Requests contributors. Apache License 2.0.
+FlatBuffers — Google and contributors. Apache License 2.0.
+Inno Setup — Jordan Russell and Martijn Laan. The builder's license is included.
+
+https://www.python.org/psf/license/
+https://www.tcl-lang.org/software/tcltk/license.html
+https://github.com/pytorch/pytorch
+https://github.com/microsoft/onnxruntime
+https://github.com/huggingface/transformers
+https://github.com/opencv/opencv
+https://github.com/opencv/opencv-python
+https://numpy.org/
+https://python-pillow.org/
+https://github.com/visioncortex/vtracer
+https://github.com/baseplate-admin/resvg-py
+https://github.com/linebender/resvg
+https://requests.readthedocs.io/
+https://github.com/google/flatbuffers
+https://jrsoftware.org/isinfo.php
+
+The installer retains the notices delivered inside the runtime packages.
+The generated runtime inventory records versions and copies available
+license and notice files into the installed licenses folder for easy access.
+The optional CUDA PyTorch download carries its own PyTorch and bundled
+NVIDIA terms in the downloaded runtime. Microsoft Visual C++ Redistributable
+is distributed by Microsoft under its own terms.
+
+OpenAI and Google Gemini are optional external services governed by their
+provider terms. No third-party API service is bundled with the program.
